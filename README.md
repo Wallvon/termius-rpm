@@ -23,7 +23,7 @@ rpmbuild --target x86_64 -bb termius-app.spec
 
 4. Install the package. It may be called something else depending on your distribution.
 ```bash
-sudo rpm -i ~/rpmbuild/RPMS/x86_64/termius-app-8.6.0-1.fc39.x86_64.rpm
+sudo rpm -i --nosignature ~/rpmbuild/RPMS/x86_64/termius-app-10.4.1-1.fc45.x86_64.rpm
 ```
 
 ## Why is this not on Fedora Copr?
