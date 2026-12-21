@@ -8,7 +8,8 @@ Release: 1%{?dist}
 License: custom
 URL: https://termius.com/
 Source: https://termius.com/download/linux/Termius.deb
-BuildRequires: bsdtar, gtk3, libnotify, nss, libXScrnSaver, libXtst, xdg-utils, at-spi2-core, libuuid, libsecret, libappindicator-gtk3
+AutoReq: no
+Requires: bsdtar, gtk3, libnotify, nss, libXScrnSaver, libXtst, xdg-utils, at-spi2-core, libuuid, libsecret, libappindicator-gtk3
 ExclusiveArch: x86_64
 
 %description
